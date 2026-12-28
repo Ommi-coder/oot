@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: dash
+    runtime: python
+    plan: free
+    healthCheckPath: /healthz
+    autoDeploy: true
+    buildCommand: "echo 'No build step required'"
+    startCommand: "python3 dash.py"
+    envVars:
+      - key: DASH_HOST
+        value: 0.0.0.0
+      - key: GROQ_API_KEY
+        sync: false
