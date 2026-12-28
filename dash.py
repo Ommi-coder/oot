@@ -506,7 +506,7 @@ PAGE = r"""<!doctype html>
       });
     }
 
-    addMessage("Hello Ommi! I'm Dash your Personal AI assistant!", "assistant");
+    addMessage("Hello I'm Dash AI!", "assistant");
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
@@ -555,7 +555,7 @@ PAGE = r"""<!doctype html>
     reset.addEventListener("click", async () => {
       await fetch("/api/reset", {method: "POST"});
       messages.replaceChildren();
-      addMessage("Hello Ommi! I'm Dash your Personal AI assistant!", "assistant");
+      addMessage("Hello I'm Dash AI!", "assistant");
       input.focus();
     });
 
