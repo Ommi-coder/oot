@@ -333,6 +333,15 @@ PAGE = r"""<!doctype html>
       font-weight: 800;
     }
     h1 { margin: 0; font-size: 17px; }
+    .creator {
+      position: fixed;
+      right: 24px;
+      bottom: 20px;
+      z-index: 10;
+      color: var(--muted);
+      font-size: 12px;
+      pointer-events: none;
+    }
     #messages {
       overflow-y: auto;
       padding: 22px;
@@ -424,6 +433,7 @@ PAGE = r"""<!doctype html>
 </head>
 <body>
   <main class="shell">
+    <div class="creator">Made by Ommi-Coder</div>
     <header>
       <div class="brand">
         <div class="logo">D</div>
